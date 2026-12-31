@@ -1,26 +1,6 @@
-# Wedding / Event Booking Site
+# Dilnaaz Weddings & Events — Wedding & Event Booking Demo (Queue #14)
 
-**Portfolio Build Queue #14 — Multi-Talented Services (MTS)**
-Owner of the queue: AICOS-116 (Portfolio Curator) · Repo & hosting: AICOS-114 (GitHub, Hosting & Deployment)
+Fictional wedding & events company demo: 6 venues (Lahore / Gujranwala / Karachi), 3 per-guest packages, priced add-ons, deterministic season-Saturday availability against a printed fixed demo clock (Sunday 22 Nov 2026), a working date-enquiry flow with itemised totals, My Enquiries with cancel-frees-date, and WhatsApp enquiry with a recorded local demo log. All data is DEMO data.
 
-- **Industry / type:** Events — venues, packages, date enquiry (wedding season Oct–Feb)
-- **Design system:** Editorial Luxury (house systems owned by AICOS-112)
-- **Key integrations (demo data):** Date-availability enquiry, package pages, WhatsApp
-- **Built by:** AICOS-107 (Booking Website Builds)
-- **Pricing v3 mapping:** Business tier + Booking add-on
-
-**Status: BUILT — 2026-11-21 · Visual Quality Scorecard 91/100 (evidence bar; see repo files for the verdict)**
-
-Rules for this repo: one repo per portfolio asset · hosted preview link (Netlify default) once built · this asset is a **DEMO** and is labelled DEMO wherever it is shown · integrations pre-wired with demo data only · QA pass by AICOS-115 before it is shown to any prospect.
-
----
-
-## Preview — Full-Page Screenshots
-
-**Desktop — full page:**
-
-![Homepage — desktop full page](screenshots/index-desktop.png)
-
-**Phone — full page:**
-
-![Homepage — phone full page](screenshots/index-phone.png)
+Build notes: BUILD-NOTES.md · Verdict: Scorecard-Verdict.md · Packs: Signoff-Pack.md, Performance-Pack.md.
+Video: none — photo + CSS motion (generation region-blocked 403, not attempted).
